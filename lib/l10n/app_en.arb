@@ -1,0 +1,309 @@
+{
+  "@@locale": "en",
+  "appTitle": "GiftBox",
+  "tagline": "A motivational platform for parent and child",
+  "parentLogin": "Parent login",
+  "childLogin": "Child login",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "usernameLabel": "Username",
+  "pinLabel": "PIN code",
+  "loginButton": "Sign in",
+  "parentToggle": "Parent",
+  "childToggle": "Child",
+  "parentLoginError": "Invalid parent credentials",
+  "childLoginError": "Invalid username or PIN",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "navHome": "Home",
+  "navStore": "Store",
+  "navLamp": "Lamp",
+  "navApprovals": "Approvals",
+  "navTasks": "Tasks",
+  "navFamily": "Family",
+  "welcomeTo": "Welcome to",
+  "childHomeGreeting": "Hi, {name}!",
+  "@childHomeGreeting": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "heroSubtitle": "Collect points, complete tasks, and earn awesome rewards!",
+  "summaryTitle": "Your summary",
+  "viewAll": "View all",
+  "rewardsReady": "Rewards ready",
+  "tasksCompleted": "Tasks done",
+  "points": "Points",
+  "dailyActionTitle": "What would you like to do today?",
+  "dailyActionSubtitle": "Updates and new tasks are waiting for you",
+  "exploreNow": "Explore now",
+  "rewardWhenYouSee": "When you see the ",
+  "rewardLampOn": "lamp light on",
+  "rewardWaiting": ",\nsomething is waiting for you. ",
+  "rewardOpenGift": "Open the gift box and take ",
+  "rewardSmallGift": "your little challenge",
+  "rewardThen": "",
+  "rewardTurnOff": "",
+  "rewardEnd": ".",
+  "giftBoxLabel": "Gift Box",
+  "lampTitle": "Success lamp",
+  "lampLit": "Great! The lamp is on",
+  "lampReadyToTurnOn": "Ready to turn on — parent can switch it",
+  "lampCompleteTasks": "Complete your tasks to light the lamp",
+  "turnOnLamp": "Turn on lamp",
+  "turnOffLamp": "Turn off lamp",
+  "lampTurnedOff": "Lamp turned off",
+  "pointUnit": "pts",
+  "pointsRemainingLamp": "{remaining} points left to light the lamp",
+  "@pointsRemainingLamp": {
+    "placeholders": {
+      "remaining": { "type": "int" }
+    }
+  },
+  "lampScreenSubtitle": "Collect points to light the lamp and earn a reward",
+  "pointsTabPositive": "Positive tasks",
+  "pointsTabFocus": "Needs focus",
+  "activateLamp": "Activate lamp",
+  "noTasksInSection": "No tasks in this section",
+  "homePointsLabel": "{points} home points",
+  "@homePointsLabel": {
+    "placeholders": {
+      "points": { "type": "int" }
+    }
+  },
+  "parentDashboard": "Parent dashboard",
+  "parentSubtitle": "Track your child's progress and approve achievements",
+  "dailySummary": "Today's status summary",
+  "currentPoints": "Current points",
+  "lampLighting": "Lamp progress",
+  "taskManagement": "Task management",
+  "totalTasksCount": "{count} tasks total",
+  "@totalTasksCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "allTasksComplete": "All tasks complete — well done!",
+  "noCompletedTasks": "No completed tasks yet",
+  "tabIncomplete": "Incomplete ({count})",
+  "@tabIncomplete": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "tabCompleted": "Completed ({count})",
+  "@tabCompleted": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "statusCompleted": "Completed",
+  "statusPendingApproval": "Pending approval",
+  "categoryPositive": "Positive task",
+  "categoryNeedsFocus": "Needs focus",
+  "noApprovals": "No approval requests right now",
+  "approvalsTitle": "Approval requests",
+  "reviewAchievements": "Review {childName}'s achievements",
+  "@reviewAchievements": {
+    "placeholders": {
+      "childName": { "type": "String" }
+    }
+  },
+  "reject": "Reject",
+  "approve": "Approve",
+  "familyManagement": "Family management",
+  "createChildAccount": "Create a new child account",
+  "childNameLabel": "Child name",
+  "createAccount": "Create account",
+  "registeredChildren": "Registered children",
+  "logout": "Sign out",
+  "accountCreatedSuccess": "Child account created successfully",
+  "editChild": "Edit child",
+  "editParentAccount": "Edit account",
+  "currentPasswordLabel": "Current password",
+  "newPasswordLabel": "New password",
+  "passwordOptionalHint": "Leave empty to keep current password",
+  "parentAccountUpdatedSuccess": "Account updated successfully",
+  "parentAccountUpdateFailed": "Could not update account. Please try again.",
+  "currentPasswordIncorrect": "Current password is incorrect",
+  "emailAlreadyTaken": "This email is already in use",
+  "deleteChild": "Delete child",
+  "saveChanges": "Save changes",
+  "deleteChildConfirmTitle": "Delete child account?",
+  "deleteChildConfirmBody": "Are you sure you want to delete {childName}? This cannot be undone.",
+  "@deleteChildConfirmBody": {
+    "placeholders": {
+      "childName": { "type": "String" }
+    }
+  },
+  "childUpdatedSuccess": "Child account updated successfully",
+  "childDeletedSuccess": "Child account deleted successfully",
+  "deleteTask": "Delete task",
+  "deleteTaskConfirmTitle": "Delete task?",
+  "deleteTaskConfirmBody": "Are you sure you want to delete \"{taskTitle}\"? This cannot be undone.",
+  "@deleteTaskConfirmBody": {
+    "placeholders": {
+      "taskTitle": { "type": "String" }
+    }
+  },
+  "taskDeletedSuccess": "Task deleted successfully",
+  "taskDeleteFailed": "Could not delete the task. Please try again.",
+  "deleteGift": "Delete gift",
+  "deleteGiftConfirmTitle": "Delete gift?",
+  "deleteGiftConfirmBody": "Are you sure you want to delete \"{giftName}\"? It will be removed for you and your child.",
+  "@deleteGiftConfirmBody": {
+    "placeholders": {
+      "giftName": { "type": "String" }
+    }
+  },
+  "giftDeletedSuccess": "Gift deleted successfully",
+  "giftDeleteFailed": "Could not delete the gift. Please try again.",
+  "pinOptionalHint": "Leave empty to keep current PIN",
+  "addNewTask": "Add new task",
+  "taskTitleLabel": "Task title",
+  "pointsLabel": "Points",
+  "taskType": "Task type",
+  "taskIconLabel": "Choose a task icon",
+  "pluginRestartRequired": "Stop the app completely, then run it again with flutter run (not hot reload).",
+  "loginNetworkError": "Could not reach the server. Check your internet connection and try again.",
+  "childUpdateFailed": "Could not update the child. Please try again.",
+  "sessionExpired": "Session expired. Please sign in again.",
+  "lampActionFailed": "Could not update the lamp. Please try again.",
+  "taskSubmitFailed": "Could not send the task. Please try again.",
+  "positiveChip": "Positive",
+  "focusChip": "Needs focus",
+  "saveTask": "Save task",
+  "taskSentForApproval": "Sent \"{taskTitle}\" for parent approval",
+  "taskDetailsDialogTitle": "Did you finish the task?",
+  "taskDetailsDialogSubtitle": "Tap the check if you did it, or the X if not yet.",
+  "taskDetailsChoiceYes": "Yes ✓",
+  "taskDetailsChoiceNo": "No ✗",
+  "taskDetailsSubmit": "Send to parent",
+  "taskDetailsCancel": "Cancel",
+  "childTaskDetailsLabel": "Child's details",
+  "@taskSentForApproval": {
+    "placeholders": {
+      "taskTitle": { "type": "String" }
+    }
+  },
+  "lampReadyActivation": "The lamp is ready to activate!",
+  "needMorePoints": "You need {remaining} more points to activate the lamp",
+  "@needMorePoints": {
+    "placeholders": {
+      "remaining": { "type": "int" }
+    }
+  },
+  "giftEnjoyMessage": "Congrats! Enjoy your gift — lamp turned off",
+  "newTaskFromParent": "New task from parent",
+  "taskDoneSuffix": " completed",
+  "task1Title": "Tidy your room",
+  "task1Desc": "Make your bed and put your toys away.",
+  "task2Title": "Read for 15 minutes",
+  "task2Desc": "Read a short story or a chapter of your favorite book.",
+  "task3Title": "Help in the kitchen",
+  "task3Desc": "Help prepare a snack or set the table.",
+  "task4Title": "Drink water",
+  "task4Desc": "Drink 6 glasses of water during the day.",
+  "task5Title": "Share a toy",
+  "task5Desc": "Share a toy with a family member.",
+  "task6Title": "Math homework",
+  "task6Desc": "Finish today's math exercises.",
+  "task7Title": "Speak quietly",
+  "task7Desc": "Keep a quiet voice while playing or studying.",
+  "task8Title": "Put away phone",
+  "task8Desc": "Stay away from your phone for one hour.",
+  "task9Title": "Wake up on time",
+  "task9Desc": "Wake up on time without delay.",
+  "approval6Title": "Math homework completed",
+  "defaultChildName": "Layla",
+  "percentValue": "{percent}%",
+  "@percentValue": {
+    "placeholders": {
+      "percent": { "type": "int" }
+    }
+  },
+  "pointsPlus": "+{points}",
+  "@pointsPlus": {
+    "placeholders": {
+      "points": { "type": "int" }
+    }
+  },
+  "pointsSlash": " / {target}",
+  "@pointsSlash": {
+    "placeholders": {
+      "target": { "type": "int" }
+    }
+  },
+  "lampTargetTitle": "Points needed to light the lamp",
+  "lampTargetHint": "Set how many points the child must earn before the lamp can turn on.",
+  "lampTargetSave": "Save",
+  "lampTargetUpdated": "Lamp target updated",
+  "childPhoto": "Child photo",
+  "pickPhoto": "Choose photo",
+  "changePhoto": "Change photo",
+  "removePhoto": "Remove photo",
+  "notificationsTitle": "Notifications",
+  "noNotifications": "No notifications yet",
+  "targetReachedNotification": "{childName} reached {target}/{target}! Turn on the lamp so they can open the gift box.",
+  "@targetReachedNotification": {
+    "placeholders": {
+      "childName": { "type": "String" },
+      "target": { "type": "int" }
+    }
+  },
+  "addTaskGroup": "Task group + quiz + gifts",
+  "addTaskGroupHint": "Add tasks in one group, link quiz questions, then set numbered gifts.",
+  "addTaskGroupMenuHint": "Tasks + quiz + numbered reward",
+  "taskGroupTitleLabel": "Group name",
+  "taskGroupTasksSection": "Tasks",
+  "taskGroupQuizSection": "Quiz questions",
+  "taskGroupGiftsSection": "Gift numbers",
+  "taskGroupGiftsHint": "Each number maps to a gift — child picks after passing the quiz.",
+  "giftTitleHint": "Gift name",
+  "saveTaskGroup": "Save group",
+  "taskGroupCreated": "Task group created successfully",
+  "taskGroupValidationError": "Please complete all required fields",
+  "quizQuestionLabel": "Question",
+  "quizQuestionHint": "Enter the question",
+  "quizOptionLabel": "Option",
+  "giftStoreTitle": "Gift store",
+  "giftStoreSubtitle": "Gifts your child chose after the quiz",
+  "giftStoreEmpty": "No gifts chosen yet",
+  "quizTitle": "Group quiz",
+  "quizSubtitle": "Answer all questions correctly to pick your gift number",
+  "quizSubmit": "Submit answers",
+  "quizAnswerAll": "Please answer all questions",
+  "quizWrongAnswers": "Some answers are wrong — try again",
+  "quizPassed": "Great! Pick your gift number from the gift box",
+  "quizAvailableBanner": "Tasks done! Quiz is ready",
+  "startQuiz": "Start quiz",
+  "pickGiftNumberTitle": "Pick a number",
+  "pickGiftNumberHint": "Each number has a different gift — pick one",
+  "giftRevealedTitle": "Your gift!",
+  "giftNumberLabel": "Number {number}",
+  "@giftNumberLabel": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "giftRevealClose": "OK",
+  "giftPickFailed": "Could not pick the gift. Please try again.",
+  "lampMustBeOnForGift": "The lamp must be on — ask your parent to turn it on",
+  "giftAddedToStore": "Your gift was added to the store!",
+  "addGiftImage": "Add image",
+  "changeGiftImage": "Change image",
+  "giftSlotNeedsNameOrImage": "Each number needs a gift name or an image",
+  "approvalFailed": "Could not approve. Please try again.",
+  "approvalAlreadyProcessed": "This task was already approved — list refreshed",
+  "approvalServerError": "Server error — make sure the latest backend is uploaded and migrate was run",
+  "childGiftStoreSubtitle": "Gifts you earned",
+  "quizSelectAnswer": "Select answer",
+  "quizNotReady": "Quiz is not ready — refresh or complete tasks first",
+  "completeTasksForGift": "Complete all group tasks first to unlock the quiz",
+  "moreGiftsCount": "+{count} more gifts",
+  "@moreGiftsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  }
+}

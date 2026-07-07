@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081216650183",
+    "project_id": "giftbox-38c6e",
+    "storage_bucket": "giftbox-38c6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081216650183:android:dc6760d141067c2103a7e2",
+        "android_client_info": {
+          "package_name": "com.giftbox.gift_box"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdW5vjZSV0_43N7LWorOgdIIw9SzLcksI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
